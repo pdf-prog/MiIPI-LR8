@@ -1,0 +1,8 @@
+using System;
+class Farewell
+{
+    public static void SayGoodbye()
+    {
+        Console.WriteLine("Goodbye from Task2!");
+    }
+}
